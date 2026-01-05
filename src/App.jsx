@@ -1,5 +1,5 @@
 import Navbar from "./components/Navbar";
-import MainContent from "./components/MainContent";
+import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Header from "./components/Header";
 import { useState, useEffect } from "react";
@@ -51,8 +51,8 @@ export default function App() {
           <About />
         </div>
 
-        <div className="flex-1 flex items-start ml-10">
-          <MainContent />
+        <div className="flex-1 my-8 mx-4 flex items-start">
+          <Projects />
         </div>
         <div className="flex-1 flex items-start">
           <Footer />

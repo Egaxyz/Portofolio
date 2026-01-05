@@ -118,7 +118,7 @@ export default function ProjectGallery() {
       <div className="relative flex items-center justify-center px-4 md:px-0">
         <button
           onClick={prevProject}
-          className="absolute left-[-20px] md:left-[-60px] z-30 p-2 md:p-4 hover:bg-gray-700 bg-gray-800/70 rounded-full transition"
+          className="absolute left-[-15px] md:left-[-60px] z-30 p-2 md:p-4 hover:bg-gray-700 bg-gray-800/70 rounded-full transition"
         >
           <ChevronLeft className="w-7 h-7 md:w-10 md:h-10" />
         </button>
@@ -201,7 +201,7 @@ export default function ProjectGallery() {
 
         <button
           onClick={nextProject}
-          className="absolute right-[-20px] md:right-[-60px] z-30 p-2 md:p-4 hover:bg-gray-700 bg-gray-800/70 rounded-full transition"
+          className="absolute right-[-15px] md:right-[-60px] z-30 p-2 md:p-4 hover:bg-gray-700 bg-gray-800/70 rounded-full transition"
         >
           <ChevronRight className="w-7 h-7 md:w-10 md:h-10" />
         </button>

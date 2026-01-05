@@ -2,8 +2,8 @@ import { Github, Linkedin, Mail } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="dark:bg-[#1f2937] bg-slate-400 border-t border-gray-700 mt-20">
-      <div className="max-w-6xl mx-auto px-6 py-3">
+    <footer className="dark:bg-[#1f2937] w-full bg-slate-400 border-t border-gray-700 mt-20">
+      <div className="px-9 py-3">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
             <h2 className="text-xl font-bold mb-2">Ezio Joestar</h2>
@@ -14,7 +14,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold mb-3">Quick Links</h3>
+            <h3 className="font-semibold mb-2">Quick Links</h3>
             <ul className="space-y-2  text-sm">
               <li>
                 <a href="#header" className="hover:text-white transition">
@@ -31,15 +31,10 @@ export default function Footer() {
                   Projects
                 </a>
               </li>
-              {/* <li>
-                <a href="#contact" className="hover:text-white transition">
-                  Contact
-                </a>
-              </li> */}
             </ul>
           </div>
 
-          <div className="sm:hidden">
+          <div className="">
             <h3 className="font-semibold mb-3">Connect</h3>
             <div className="flex gap-4">
               <a
@@ -69,7 +64,7 @@ export default function Footer() {
                 <Mail className="w-5 h-5" />
               </a>
             </div>
-            <p className="text-gray-500 text-sm mt-8">
+            <p className="text-gray-500 text-sm mt-4">
               © {new Date().getFullYear()} Egaxyz. All rights reserved.
             </p>
           </div>

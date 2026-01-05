@@ -7,11 +7,10 @@ export default function Navbar() {
         w-full
         shadow-sm 
         p-5 pr-10 
-        flex justify-end 
+        flex justify-between
         select-none
-        bg-transparent
         z-50
-        bg-gray-400
+        bg-slate-500
         dark:bg-transparent
         "
     >
@@ -34,6 +33,8 @@ export default function Navbar() {
         >
           Projects
         </a>
+      </nav>
+      <nav className="flex">
         <a href="https://github.com/Egaxyz" target="blank">
           <FaGithub className=" h-8 w-8 hover:text-black hover:rounded-full  cursor-pointer " />
         </a>
