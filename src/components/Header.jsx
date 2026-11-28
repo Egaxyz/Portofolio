@@ -111,9 +111,6 @@ export default function Header({ theme }) {
                     ERP
                   </li>
                 </a>
-                <li className="hover:underline italic hover:cursor-pointer py-1">
-                  Edutama
-                </li>
                 <a
                   href="https://landing-page-resto-omega.vercel.app/"
                   target="blank"
